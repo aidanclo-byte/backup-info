@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Aidan Lo's Media Art Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =========================================================
+       HERO
+  ========================================================== -->
+
+  <header class="hero">
+
+    <div class="hero-content">
+
+      <p class="eyebrow">AIDAN LO</p>
+
+      <h1>
+        MEDIA ART<br>
+        PORTFOLIO
+      </h1>
+
+    </div>
+
+  </header>
+
+
+  <!-- =========================================================
+       PROJECTS
+  ========================================================== -->
+
+  <main>
+
+    <section class="projects">
+
+      <div class="projects-heading">
+
+        <p class="eyebrow">SELECTED WORK</p>
+
+        <h2>
+          Explore the projects.
+        </h2>
+
+      </div>
+
+
+      <div class="project-grid">
+
+        <!-- MAT111WN -->
+
+        <a href="MAT111WN/index.html" class="project-card">
+
+          <span class="project-number">01</span>
+
+          <div class="project-card-content">
+
+            <h3>MAT111WN</h3>
+
+            <p>Interactive website</p>
+
+          </div>
+
+          <span class="project-arrow">↗</span>
+
+        </a>
+
+
+        <!-- MAT10 -->
+
+        <a href="MAT10/index.html" class="project-card">
+
+          <span class="project-number">02</span>
+
+          <div class="project-card-content">
+
+            <h3>MAT10</h3>
+
+            <p>Presentation / PDF</p>
+
+          </div>
+
+          <span class="project-arrow">↗</span>
+
+        </a>
+
+
+        <!-- MAT110CF -->
+
+        <a href="MAT110CF/index.html" class="project-card">
+
+          <span class="project-number">03</span>
+
+          <div class="project-card-content">
+
+            <h3>MAT110CF</h3>
+
+            <p>Presentation / PDF</p>
+
+          </div>
+
+          <span class="project-arrow">↗</span>
+
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+
+  <footer>
+    <p>
+      Aidan Lo ~ aidanclo@ucsb.edu ~ 2026
+    </p>
+
+  </footer>
+
+</body>
+
+</html>
